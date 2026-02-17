@@ -1,16 +1,123 @@
-# taskflow_flutter
+# 🚀 TaskFlow — Flutter Clean Architecture Demo
 
-Task Flow Sample app for portfolio
+A **production-style Flutter application** demonstrating **Clean Architecture**, **MVVM pattern**, and **Provider state management** with a scalable and maintainable project structure.
 
-## Getting Started
+This project is created as part of a professional mobile development portfolio to showcase real-world architecture practices used in modern Flutter applications.
 
-This project is a starting point for a Flutter application.
+---
 
-A few resources to get you started if this is your first Flutter project:
+## ✨ Features
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+* ✅ Clean Architecture (Data • Domain • Presentation layers)
+* ✅ MVVM inspired structure
+* ✅ Provider State Management
+* ✅ Scalable folder structure
+* ✅ Separation of concerns
+* ✅ Repository pattern implementation
+* ✅ Local data source simulation
+* ✅ Professional code documentation
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## 🧱 Architecture Overview
+
+The project follows **Clean Architecture principles**:
+
+```
+lib/
+│
+├── core/            → Common utilities & constants
+├── data/            → Models, repositories, data sources
+├── domain/          → Entities, repository contracts, use cases
+├── presentation/    → UI, ViewModels, widgets
+└── main.dart        → App entry point
+```
+
+### Layer Responsibilities
+
+**Domain Layer**
+
+* Business logic
+* Entities & UseCases
+* No dependency on Flutter
+
+**Data Layer**
+
+* Repository implementations
+* Models & data sources
+* Handles data mapping
+
+**Presentation Layer**
+
+* UI Screens
+* ViewModels (State handling)
+* User interaction logic
+
+---
+
+## 📱 Screens
+
+* Task List Screen
+* Add Task functionality
+* Reactive UI updates using Provider
+
+---
+
+## 🛠️ Tech Stack
+
+* Flutter (Dart)
+* Provider (State Management)
+* Clean Architecture
+* MVVM Pattern
+* Material UI
+
+---
+
+## ⚙️ Getting Started
+
+### 1️⃣ Clone Repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/flutter-clean-architecture-taskflow.git
+```
+
+### 2️⃣ Install Dependencies
+
+```bash
+flutter pub get
+```
+
+### 3️⃣ Run App
+
+```bash
+flutter run
+```
+
+---
+
+## 📂 Project Purpose
+
+This repository demonstrates how to build a **scalable Flutter application** suitable for real production environments instead of beginner-level structures.
+
+It is intended for:
+
+* Developers learning architecture
+* Portfolio demonstration
+* Client evaluation projects
+
+---
+
+## 👨‍💻 Author
+
+**Keshav Passi**
+Mobile App Developer (Android • Flutter • React Native)
+
+GitHub: [https://github.com/KeshavPassi1994](https://github.com/KeshavPassi1994)
+
+---
+
+## ⭐ Support
+
+If you find this project helpful, consider giving it a ⭐ on GitHub.
+
+---
